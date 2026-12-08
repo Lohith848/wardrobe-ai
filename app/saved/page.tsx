@@ -72,7 +72,7 @@ export default function SavedPage() {
               fontWeight: 500,
             }}
           >
-            Create new outfit
+            Create a new outfit
           </Link>
         </div>
 
